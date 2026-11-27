@@ -1,0 +1,8 @@
+# Adult websites operating in Bulgaria
+# One domain per line. Text after # is a comment (brand / operator / note).
+
+deeplove.bg              # Deep Love
+sex-store.bg             # Sex-Store.bg
+r-ex.bg                  # R-EX
+cleopatrabg.com          # Cleopatra BG
+bgsexshop.com            # BG Sex Shop

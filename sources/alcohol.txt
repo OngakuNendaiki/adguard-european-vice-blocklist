@@ -1,0 +1,22 @@
+# Alcohol websites operating in Bulgaria
+# One domain per line. Text after # is a comment (brand / operator / note).
+
+drinklink.bg             # DrinkLink
+partydrinks.bg           # PartyDrinks
+lightsmarket.bg          # Lights Market
+whisky.bg                # Whisky.bg
+kiriika.bg               # Kiriika
+drinkme.bg               # DrinkMe
+gigadrinks.com           # GigaDrinks
+casavino.bg              # Casavino
+vinarna.bg               # VinarnaBG
+apollowine.com           # Apollo Wine
+winecorner.bg            # Wine Corner
+crafter.bg               # Crafter
+club.100beers.bg         # 100 Beers
+royalwinery.bg           # Royal Winery
+haralambievi.com         # Haralambievi Winery
+magurawinery.bg          # Magura Winery
+domaineboyar.com         # Domaine Boyar
+vinprom-troyan.bg        # Vinprom Troyan
+zagorkacompany.bg        # Zagorka (Heineken)

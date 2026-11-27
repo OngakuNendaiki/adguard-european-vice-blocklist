@@ -1,0 +1,43 @@
+# Title: AdGuard Bulgarian vice blocklist - Gambling
+# Description: Gambling websites operating in Bulgaria.
+# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 36
+
+0.0.0.0 7777.bg
+0.0.0.0 8888.bg
+0.0.0.0 admiralbet.bg
+0.0.0.0 alphawin.bg
+0.0.0.0 bet.bg
+0.0.0.0 bet365.com
+0.0.0.0 betano.bg
+0.0.0.0 bethub.bg
+0.0.0.0 betvam.bg
+0.0.0.0 betwild.com
+0.0.0.0 bigbet.bg
+0.0.0.0 bwin.com
+0.0.0.0 cosmobet.com
+0.0.0.0 efbet.com
+0.0.0.0 elitbet.bg
+0.0.0.0 everbet.bg
+0.0.0.0 goldbet.com
+0.0.0.0 igra.bg
+0.0.0.0 imperiabet.bg
+0.0.0.0 inbet.com
+0.0.0.0 magicbet.bg
+0.0.0.0 mrbit.bg
+0.0.0.0 nv.casino
+0.0.0.0 palmsbet.com
+0.0.0.0 planbet.com
+0.0.0.0 pokerstars.bg
+0.0.0.0 qbet.bg
+0.0.0.0 sesame.bg
+0.0.0.0 slotino.bg
+0.0.0.0 slybet.com
+0.0.0.0 sportingwin.com
+0.0.0.0 topwin.bg
+0.0.0.0 toto.bg
+0.0.0.0 vulkanspiele.com
+0.0.0.0 webbet.bg
+0.0.0.0 winbet.bg

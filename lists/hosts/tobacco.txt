@@ -1,0 +1,21 @@
+# Title: AdGuard Bulgarian vice blocklist - Tobacco and vaping
+# Description: Tobacco and vaping websites operating in Bulgaria.
+# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 14
+
+0.0.0.0 bg.iqos.com
+0.0.0.0 bg.vawoo.com
+0.0.0.0 e-cigari.bg
+0.0.0.0 e-vape.bg
+0.0.0.0 ecigarette.bg
+0.0.0.0 elcigari.com
+0.0.0.0 kupisinargile.bg
+0.0.0.0 nargile.bg
+0.0.0.0 nargilebulgaria.com
+0.0.0.0 tobacco.bg
+0.0.0.0 vape.bg
+0.0.0.0 vaperbg.com
+0.0.0.0 vapexbg.com
+0.0.0.0 vapor.bg

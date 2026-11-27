@@ -1,0 +1,81 @@
+# Title: AdGuard Bulgarian vice blocklist - All categories
+# Description: Gambling, alcohol, tobacco/vaping and adult retail websites operating in Bulgaria.
+# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 74
+
+0.0.0.0 7777.bg
+0.0.0.0 8888.bg
+0.0.0.0 admiralbet.bg
+0.0.0.0 alphawin.bg
+0.0.0.0 apollowine.com
+0.0.0.0 bet.bg
+0.0.0.0 bet365.com
+0.0.0.0 betano.bg
+0.0.0.0 bethub.bg
+0.0.0.0 betvam.bg
+0.0.0.0 betwild.com
+0.0.0.0 bg.iqos.com
+0.0.0.0 bg.vawoo.com
+0.0.0.0 bgsexshop.com
+0.0.0.0 bigbet.bg
+0.0.0.0 bwin.com
+0.0.0.0 casavino.bg
+0.0.0.0 cleopatrabg.com
+0.0.0.0 club.100beers.bg
+0.0.0.0 cosmobet.com
+0.0.0.0 crafter.bg
+0.0.0.0 deeplove.bg
+0.0.0.0 domaineboyar.com
+0.0.0.0 drinklink.bg
+0.0.0.0 drinkme.bg
+0.0.0.0 e-cigari.bg
+0.0.0.0 e-vape.bg
+0.0.0.0 ecigarette.bg
+0.0.0.0 efbet.com
+0.0.0.0 elcigari.com
+0.0.0.0 elitbet.bg
+0.0.0.0 everbet.bg
+0.0.0.0 gigadrinks.com
+0.0.0.0 goldbet.com
+0.0.0.0 haralambievi.com
+0.0.0.0 igra.bg
+0.0.0.0 imperiabet.bg
+0.0.0.0 inbet.com
+0.0.0.0 kiriika.bg
+0.0.0.0 kupisinargile.bg
+0.0.0.0 lightsmarket.bg
+0.0.0.0 magicbet.bg
+0.0.0.0 magurawinery.bg
+0.0.0.0 mrbit.bg
+0.0.0.0 nargile.bg
+0.0.0.0 nargilebulgaria.com
+0.0.0.0 nv.casino
+0.0.0.0 palmsbet.com
+0.0.0.0 partydrinks.bg
+0.0.0.0 planbet.com
+0.0.0.0 pokerstars.bg
+0.0.0.0 qbet.bg
+0.0.0.0 r-ex.bg
+0.0.0.0 royalwinery.bg
+0.0.0.0 sesame.bg
+0.0.0.0 sex-store.bg
+0.0.0.0 slotino.bg
+0.0.0.0 slybet.com
+0.0.0.0 sportingwin.com
+0.0.0.0 tobacco.bg
+0.0.0.0 topwin.bg
+0.0.0.0 toto.bg
+0.0.0.0 vape.bg
+0.0.0.0 vaperbg.com
+0.0.0.0 vapexbg.com
+0.0.0.0 vapor.bg
+0.0.0.0 vinarna.bg
+0.0.0.0 vinprom-troyan.bg
+0.0.0.0 vulkanspiele.com
+0.0.0.0 webbet.bg
+0.0.0.0 whisky.bg
+0.0.0.0 winbet.bg
+0.0.0.0 winecorner.bg
+0.0.0.0 zagorkacompany.bg

@@ -1,0 +1,26 @@
+! Title: AdGuard Bulgarian vice blocklist - Alcohol
+! Description: Alcohol websites operating in Bulgaria.
+! Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+! License: MIT
+! Expires: 7 days
+! Entries: 19
+!
+||apollowine.com^
+||casavino.bg^
+||club.100beers.bg^
+||crafter.bg^
+||domaineboyar.com^
+||drinklink.bg^
+||drinkme.bg^
+||gigadrinks.com^
+||haralambievi.com^
+||kiriika.bg^
+||lightsmarket.bg^
+||magurawinery.bg^
+||partydrinks.bg^
+||royalwinery.bg^
+||vinarna.bg^
+||vinprom-troyan.bg^
+||whisky.bg^
+||winecorner.bg^
+||zagorkacompany.bg^

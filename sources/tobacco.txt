@@ -1,0 +1,17 @@
+# Tobacco & vape websites operating in Bulgaria
+# One domain per line. Text after # is a comment (brand / operator / note).
+
+vape.bg                  # VAPE.BG
+vapexbg.com              # VapexBg
+elcigari.com             # Elcigari
+e-cigari.bg              # E-cigari
+e-vape.bg                # E-vape
+vaperbg.com              # VaperBG
+vapor.bg                 # Vapor.bg
+ecigarette.bg            # Ecigarette.bg (Genetix)
+bg.vawoo.com             # Vawoo (foreign shop shipping to BG)
+bg.iqos.com              # IQOS (Philip Morris Bulgaria)
+nargile.bg               # Nargile.bg
+kupisinargile.bg         # Kupisinargile
+nargilebulgaria.com      # Nargile Bulgaria
+tobacco.bg               # Tobacco.bg

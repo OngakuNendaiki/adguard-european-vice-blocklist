@@ -1,0 +1,12 @@
+# Title: AdGuard Bulgarian vice blocklist - Adult retail
+# Description: Adult retail websites operating in Bulgaria.
+# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 5
+
+0.0.0.0 bgsexshop.com
+0.0.0.0 cleopatrabg.com
+0.0.0.0 deeplove.bg
+0.0.0.0 r-ex.bg
+0.0.0.0 sex-store.bg
