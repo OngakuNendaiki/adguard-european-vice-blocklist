@@ -1,7 +1,7 @@
 # Title: AdGuard European vice blocklist - Gambling (Greece)
 # Description: Gambling websites licensed or operating in Greece.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
-# License: MIT
+# License: Apache-2.0
 # Expires: 7 days
 # Entries: 20
 

@@ -1,7 +1,7 @@
 ! Title: AdGuard European vice blocklist - Gambling (Germany)
 ! Description: Gambling websites licensed or operating in Germany.
 ! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
-! License: MIT
+! License: Apache-2.0
 ! Expires: 7 days
 ! Entries: 179
 !

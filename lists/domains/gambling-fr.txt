@@ -1,7 +1,7 @@
 # Title: AdGuard European vice blocklist - Gambling (France)
 # Description: Gambling websites licensed or operating in France.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
-# License: MIT
+# License: Apache-2.0
 # Expires: 7 days
 # Entries: 22
 

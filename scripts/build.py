@@ -55,7 +55,7 @@ def render(name, title, description, domains):
         f"Title: AdGuard European vice blocklist - {title}",
         f"Description: {description}",
         f"Homepage: https://github.com/{REPO}",
-        "License: MIT",
+        "License: Apache-2.0",
         "Expires: 7 days",
         f"Entries: {len(domains)}",
     ]

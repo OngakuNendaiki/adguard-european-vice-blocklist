@@ -83,4 +83,4 @@ To report a false positive, open an issue with the domain and why it shouldn't b
 
 ## License
 
-[MIT](LICENSE)
+[Apache License 2.0](LICENSE). See also [NOTICE](NOTICE).
