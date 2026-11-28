@@ -1,4 +1,4 @@
-! Title: AdGuard European vice blocklist - Gambling (Poland)
+! Title: AdGuard European Vice Industries Blocklist - Gambling (Poland)
 ! Description: Gambling websites licensed or operating in Poland.
 ! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 ! License: Apache-2.0

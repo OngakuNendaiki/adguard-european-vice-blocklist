@@ -1,4 +1,4 @@
-! Title: AdGuard European vice blocklist - Adult retail (Bulgaria)
+! Title: AdGuard European Vice Industries Blocklist - Adult retail (Bulgaria)
 ! Description: Adult retail websites operating in Bulgaria.
 ! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 ! License: Apache-2.0

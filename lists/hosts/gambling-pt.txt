@@ -1,4 +1,4 @@
-# Title: AdGuard European vice blocklist - Gambling (Portugal)
+# Title: AdGuard European Vice Industries Blocklist - Gambling (Portugal)
 # Description: Gambling websites licensed or operating in Portugal.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: Apache-2.0

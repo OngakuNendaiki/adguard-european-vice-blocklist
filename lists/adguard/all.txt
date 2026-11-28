@@ -1,4 +1,4 @@
-! Title: AdGuard European vice blocklist - All
+! Title: AdGuard European Vice Industries Blocklist - All
 ! Description: European gambling websites, plus alcohol, tobacco/vaping and adult retail websites in Bulgaria.
 ! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 ! License: Apache-2.0

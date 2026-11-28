@@ -1,4 +1,4 @@
-# Title: AdGuard European vice blocklist - Gambling (Belgium)
+# Title: AdGuard European Vice Industries Blocklist - Gambling (Belgium)
 # Description: Gambling websites licensed or operating in Belgium.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: Apache-2.0

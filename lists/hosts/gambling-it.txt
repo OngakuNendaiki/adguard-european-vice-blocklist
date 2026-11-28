@@ -1,4 +1,4 @@
-# Title: AdGuard European vice blocklist - Gambling (Italy)
+# Title: AdGuard European Vice Industries Blocklist - Gambling (Italy)
 # Description: Gambling websites licensed or operating in Italy.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: Apache-2.0

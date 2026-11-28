@@ -52,7 +52,7 @@ def read_source(path):
 def render(name, title, description, domains):
     domains = sorted(set(domains))
     header = [
-        f"Title: AdGuard European vice blocklist - {title}",
+        f"Title: AdGuard European Vice Industries Blocklist - {title}",
         f"Description: {description}",
         f"Homepage: https://github.com/{REPO}",
         "License: Apache-2.0",

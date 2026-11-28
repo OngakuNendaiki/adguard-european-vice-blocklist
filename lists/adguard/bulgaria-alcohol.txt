@@ -1,4 +1,4 @@
-! Title: AdGuard European vice blocklist - Alcohol (Bulgaria)
+! Title: AdGuard European Vice Industries Blocklist - Alcohol (Bulgaria)
 ! Description: Alcohol websites operating in Bulgaria.
 ! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 ! License: Apache-2.0

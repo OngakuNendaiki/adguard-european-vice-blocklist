@@ -1,4 +1,4 @@
-# Title: AdGuard European vice blocklist - Gambling (Sweden)
+# Title: AdGuard European Vice Industries Blocklist - Gambling (Sweden)
 # Description: Gambling websites licensed or operating in Sweden.
 # Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: Apache-2.0
