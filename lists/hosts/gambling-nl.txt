@@ -1,0 +1,24 @@
+# Title: AdGuard European vice blocklist - Gambling (Netherlands)
+# Description: Gambling websites licensed or operating in Netherlands.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 17
+
+0.0.0.0 711.nl
+0.0.0.0 888.nl
+0.0.0.0 bet365.nl
+0.0.0.0 betcity.nl
+0.0.0.0 betmgm.nl
+0.0.0.0 bingoal.nl
+0.0.0.0 casino777.nl
+0.0.0.0 circus.nl
+0.0.0.0 comeon.nl
+0.0.0.0 hollandcasino.nl
+0.0.0.0 jacks.nl
+0.0.0.0 kansino.nl
+0.0.0.0 onecasino.nl
+0.0.0.0 tonybet.nl
+0.0.0.0 toto.nl
+0.0.0.0 unibet.nl
+0.0.0.0 winz.nl

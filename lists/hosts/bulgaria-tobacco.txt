@@ -1,6 +1,6 @@
-# Title: AdGuard Bulgarian vice blocklist - Tobacco and vaping
+# Title: AdGuard European vice blocklist - Tobacco and vaping (Bulgaria)
 # Description: Tobacco and vaping websites operating in Bulgaria.
-# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: MIT
 # Expires: 7 days
 # Entries: 14

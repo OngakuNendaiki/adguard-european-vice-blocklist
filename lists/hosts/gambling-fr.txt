@@ -1,0 +1,29 @@
+# Title: AdGuard European vice blocklist - Gambling (France)
+# Description: Gambling websites licensed or operating in France.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 22
+
+0.0.0.0 bet365.fr
+0.0.0.0 betclic.fr
+0.0.0.0 betsson.fr
+0.0.0.0 betstars.fr
+0.0.0.0 bwin.fr
+0.0.0.0 circusbet.fr
+0.0.0.0 daznbet.fr
+0.0.0.0 feelingbet.fr
+0.0.0.0 genybet.fr
+0.0.0.0 netbet.fr
+0.0.0.0 netbetsport.fr
+0.0.0.0 olybet.fr
+0.0.0.0 partypoker.fr
+0.0.0.0 pmu.fr
+0.0.0.0 pokerstars.fr
+0.0.0.0 pokerstarsmobile.fr
+0.0.0.0 pokerstarssports.fr
+0.0.0.0 unibet.fr
+0.0.0.0 vbet.fr
+0.0.0.0 winamax.fr
+0.0.0.0 yesorno-jeu.fr
+0.0.0.0 zeturf.fr

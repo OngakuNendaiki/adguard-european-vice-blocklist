@@ -1,0 +1,27 @@
+# Title: AdGuard European vice blocklist - Gambling (Greece)
+# Description: Gambling websites licensed or operating in Greece.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 20
+
+allwyn.gr
+bet365.gr
+betsson.gr
+bwin.gr
+efbet.gr
+elabet.gr
+fonbet.gr
+interwetten.gr
+n1casino.gr
+netbet.gr
+novibet.gr
+pamestoixima.gr
+pokerstars.gr
+pokerstarscasino.gr
+regencycasino.gr
+sportingbet.gr
+stoiximan.gr
+superbet.gr
+vistabet.gr
+winmasters.gr

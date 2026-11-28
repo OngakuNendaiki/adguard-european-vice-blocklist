@@ -1,0 +1,27 @@
+# Gambling websites licensed or operating in Poland
+# Source: ksiegowosc.infor.pl list of legal bookmakers (as of 15 Jul 2021)
+
+totalcasino.pl
+lotto.pl
+etoto.pl
+efortuna.pl
+milenium.pl
+sts.pl
+trafonline.pl
+totolotek.pl
+lvbet.pl
+superbet.pl
+totalbet.pl
+iforbet.pl
+bestbet24.pl
+pzbuk.pl
+betclic.pl
+betcris.pl
+betfan.pl
+bet4fun.pl
+betters.pl
+ewinner.pl
+fuksiarz.pl
+noblebet.pl
+okbet.pl
+ebetx.pl

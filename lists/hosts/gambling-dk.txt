@@ -1,0 +1,79 @@
+# Title: AdGuard European vice blocklist - Gambling (Denmark)
+# Description: Gambling websites licensed or operating in Denmark.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 72
+
+0.0.0.0 44aces.com
+0.0.0.0 888.dk
+0.0.0.0 888casino.dk
+0.0.0.0 888poker.dk
+0.0.0.0 888sport.dk
+0.0.0.0 ahtigames.com
+0.0.0.0 bacanaplay.com
+0.0.0.0 bet25.dk
+0.0.0.0 bet365.dk
+0.0.0.0 betano.dk
+0.0.0.0 betfair.com
+0.0.0.0 betfair.dk
+0.0.0.0 betinia.dk
+0.0.0.0 betit.dk
+0.0.0.0 betmaster.dk
+0.0.0.0 betoro.dk
+0.0.0.0 betsson.dk
+0.0.0.0 bingo.dk
+0.0.0.0 bwin.dk
+0.0.0.0 campobet.dk
+0.0.0.0 cashpoint.dk
+0.0.0.0 casinoaction.dk
+0.0.0.0 casinoandfriends.com
+0.0.0.0 casinogo.dk
+0.0.0.0 casinohouse.dk
+0.0.0.0 casinomoto.dk
+0.0.0.0 casinostuen.dk
+0.0.0.0 casongo.dk
+0.0.0.0 comeon.com
+0.0.0.0 comeon.dk
+0.0.0.0 danskespil.dk
+0.0.0.0 derby25.dk
+0.0.0.0 expekt.dk
+0.0.0.0 getlucky.com
+0.0.0.0 kapowcasino.dk
+0.0.0.0 kkpoker.dk
+0.0.0.0 leovegas.dk
+0.0.0.0 loofers.dk
+0.0.0.0 marathonbet.dk
+0.0.0.0 mariacasino.dk
+0.0.0.0 megariches.com
+0.0.0.0 megariches.dk
+0.0.0.0 merkurbets.dk
+0.0.0.0 mrgreen.com
+0.0.0.0 mrgreen.dk
+0.0.0.0 mrvegas.com
+0.0.0.0 mrvegas.dk
+0.0.0.0 nordicbet.dk
+0.0.0.0 onecasino.com
+0.0.0.0 partypoker.dk
+0.0.0.0 pip.dk
+0.0.0.0 pokerstars.dk
+0.0.0.0 rod25.dk
+0.0.0.0 royalcasino.dk
+0.0.0.0 sifa-online.dk
+0.0.0.0 spildansknu.dk
+0.0.0.0 spilhuset.dk
+0.0.0.0 spilleautomaten.dk
+0.0.0.0 spillehallen.dk
+0.0.0.0 spilnu.dk
+0.0.0.0 spinking.dk
+0.0.0.0 stake.dk
+0.0.0.0 tipwin.com
+0.0.0.0 tipwin.dk
+0.0.0.0 tivolicasino.dk
+0.0.0.0 tombola.dk
+0.0.0.0 tvbingo.dk
+0.0.0.0 unibet.dk
+0.0.0.0 valhallacasino.dk
+0.0.0.0 vbet.dk
+0.0.0.0 vindercasino.dk
+0.0.0.0 vindstort.dk

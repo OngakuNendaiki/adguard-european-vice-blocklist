@@ -1,0 +1,22 @@
+# Gambling websites licensed or operating in Netherlands
+# Source: kansspelwet.nl; oplichting.com; top10casino.nl (KSA-licensed brands)
+
+tonybet.nl
+betmgm.nl
+comeon.nl
+888.nl
+onecasino.nl
+circus.nl
+jacks.nl
+winz.nl
+
+# Licensed brands named by the sources above without a printed domain; brand's national domain added
+toto.nl
+hollandcasino.nl
+betcity.nl
+kansino.nl
+unibet.nl
+bingoal.nl
+casino777.nl
+711.nl
+bet365.nl

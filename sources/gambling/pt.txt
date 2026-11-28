@@ -1,0 +1,9 @@
+# Gambling websites licensed or operating in Portugal
+# Source: portaldaqueixa.com (SRIJ-regulated operators list)
+
+betano.pt
+solverde.pt
+placard.pt
+goldenpark.pt
+casinoportugal.pt
+vincino.pt

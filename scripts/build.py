@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Build blocklists from sources/*.txt.
+"""Build blocklists from sources/.
 
-Outputs, per category and combined ("all"):
-  lists/adguard/<name>.txt   AdGuard / AdGuard Home / AdGuard DNS syntax (||domain^)
-  lists/hosts/<name>.txt     hosts file format (0.0.0.0 domain)
-  lists/domains/<name>.txt   one bare domain per line
+Sources:
+  sources/gambling/<cc>.txt    gambling domains per European country (ISO code)
+  sources/bulgaria/<name>.txt  other vice categories, Bulgaria only
+
+Outputs, in three formats under lists/adguard, lists/hosts and lists/domains:
+  all.txt                      everything
+  gambling.txt                 gambling, all countries
+  gambling-<cc>.txt            gambling, one country
+  bulgaria-<name>.txt          alcohol, tobacco and adult retail in Bulgaria
 
 Run with --check to fail if the committed lists are out of date.
 """
@@ -15,10 +20,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "sources"
 OUT = ROOT / "lists"
-REPO = "OngakuNendaiki/adguard-bulgarian-vice-blocklist"
+REPO = "OngakuNendaiki/adguard-european-vice-blocklist"
+FORMATS = ("adguard", "hosts", "domains")
 
-TITLES = {
-    "gambling": "Gambling",
+COUNTRIES = {
+    "be": "Belgium", "bg": "Bulgaria", "de": "Germany", "dk": "Denmark",
+    "es": "Spain", "fr": "France", "gr": "Greece", "it": "Italy",
+    "nl": "Netherlands", "pl": "Poland", "pt": "Portugal", "se": "Sweden",
+    "uk": "United Kingdom",
+}
+BULGARIA = {
     "alcohol": "Alcohol",
     "tobacco": "Tobacco and vaping",
     "adult": "Adult retail",
@@ -33,51 +44,73 @@ def read_source(path):
         if not d:
             continue
         if not DOMAIN_RE.match(d):
-            sys.exit(f"{path.name}:{n}: not a valid domain: {d!r}")
+            sys.exit(f"{path.relative_to(ROOT)}:{n}: not a valid domain: {d!r}")
         domains.append(d)
     return domains
 
 
-def render(name, title, domains):
-    raw = f"https://raw.githubusercontent.com/{REPO}/main/lists"
+def render(name, title, description, domains):
+    domains = sorted(set(domains))
     header = [
-        f"Title: AdGuard Bulgarian vice blocklist - {title}",
-        f"Description: {title} websites operating in Bulgaria." if name != "all" else "Description: Gambling, alcohol, tobacco/vaping and adult retail websites operating in Bulgaria.",
+        f"Title: AdGuard European vice blocklist - {title}",
+        f"Description: {description}",
         f"Homepage: https://github.com/{REPO}",
         "License: MIT",
         "Expires: 7 days",
         f"Entries: {len(domains)}",
     ]
-    adg = [f"! {h}" for h in header] + ["!"] + [f"||{d}^" for d in domains]
-    hosts = [f"# {h}" for h in header] + [""] + [f"0.0.0.0 {d}" for d in domains]
-    plain = [f"# {h}" for h in header] + [""] + domains
-    return {
-        OUT / "adguard" / f"{name}.txt": "\n".join(adg) + "\n",
-        OUT / "hosts" / f"{name}.txt": "\n".join(hosts) + "\n",
-        OUT / "domains" / f"{name}.txt": "\n".join(plain) + "\n",
+    bodies = {
+        "adguard": [f"! {h}" for h in header] + ["!"] + [f"||{d}^" for d in domains],
+        "hosts": [f"# {h}" for h in header] + [""] + [f"0.0.0.0 {d}" for d in domains],
+        "domains": [f"# {h}" for h in header] + [""] + domains,
     }
+    return {OUT / fmt / f"{name}.txt": "\n".join(lines) + "\n" for fmt, lines in bodies.items()}
 
 
 def main():
     check = "--check" in sys.argv
-    files, everything = {}, []
-    for name, title in TITLES.items():
-        domains = sorted(set(read_source(SRC / f"{name}.txt")))
-        everything += domains
-        files.update(render(name, title, domains))
-    files.update(render("all", "All categories", sorted(set(everything))))
+    files, gambling, everything = {}, [], []
 
-    stale = []
-    for path, text in files.items():
-        if check:
-            if not path.exists() or path.read_text(encoding="utf-8") != text:
-                stale.append(path.relative_to(ROOT))
-        else:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(text, encoding="utf-8")
-    if stale:
-        sys.exit("Out of date, run scripts/build.py:\n  " + "\n  ".join(map(str, stale)))
-    print(f"{'Checked' if check else 'Built'} {len(files)} files, {len(set(everything))} domains")
+    unknown = {p.stem for p in (SRC / "gambling").glob("*.txt")} - COUNTRIES.keys()
+    if unknown:
+        sys.exit(f"Add these country codes to COUNTRIES: {', '.join(sorted(unknown))}")
+
+    for cc, country in COUNTRIES.items():
+        path = SRC / "gambling" / f"{cc}.txt"
+        if not path.exists():
+            continue
+        domains = read_source(path)
+        gambling += domains
+        files.update(render(f"gambling-{cc}", f"Gambling ({country})",
+                            f"Gambling websites licensed or operating in {country}.", domains))
+    files.update(render("gambling", "Gambling (Europe)",
+                        "Gambling websites licensed or operating in European countries.", gambling))
+    everything += gambling
+
+    for name, title in BULGARIA.items():
+        domains = read_source(SRC / "bulgaria" / f"{name}.txt")
+        everything += domains
+        files.update(render(f"bulgaria-{name}", f"{title} (Bulgaria)",
+                            f"{title} websites operating in Bulgaria.", domains))
+
+    files.update(render("all", "All", "European gambling websites, plus alcohol, "
+                        "tobacco/vaping and adult retail websites in Bulgaria.", everything))
+
+    existing = {p for fmt in FORMATS for p in (OUT / fmt).glob("*.txt")}
+    if check:
+        stale = [p for p, t in files.items() if not p.exists() or p.read_text(encoding="utf-8") != t]
+        stale += sorted(existing - files.keys())
+        if stale:
+            sys.exit("Out of date, run scripts/build.py:\n  "
+                     + "\n  ".join(str(p.relative_to(ROOT)) for p in stale))
+    else:
+        for p in existing - files.keys():
+            p.unlink()
+        for p, t in files.items():
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(t, encoding="utf-8")
+    print(f"{'Checked' if check else 'Built'} {len(files)} files, "
+          f"{len(set(gambling))} gambling domains, {len(set(everything))} total")
 
 
 if __name__ == "__main__":

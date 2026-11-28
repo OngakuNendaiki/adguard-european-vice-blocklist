@@ -1,0 +1,22 @@
+! Title: AdGuard European vice blocklist - Gambling (Italy)
+! Description: Gambling websites licensed or operating in Italy.
+! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+! License: MIT
+! Expires: 7 days
+! Entries: 15
+!
+||888.it^
+||bet365.it^
+||betsson.it^
+||eurobet.it^
+||giocodigitale.it^
+||goldbet.it^
+||leovegas.it^
+||lottomatica.it^
+||netbet.it^
+||planetwin365.it^
+||pokerstars.it^
+||sisal.it^
+||snai.it^
+||stake.it^
+||williamhill.it^

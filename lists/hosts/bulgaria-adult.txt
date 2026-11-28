@@ -1,6 +1,6 @@
-# Title: AdGuard Bulgarian vice blocklist - Adult retail
+# Title: AdGuard European vice blocklist - Adult retail (Bulgaria)
 # Description: Adult retail websites operating in Bulgaria.
-# Homepage: https://github.com/OngakuNendaiki/adguard-bulgarian-vice-blocklist
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
 # License: MIT
 # Expires: 7 days
 # Entries: 5

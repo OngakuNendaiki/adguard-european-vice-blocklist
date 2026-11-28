@@ -1,0 +1,52 @@
+# Title: AdGuard European vice blocklist - Gambling (Sweden)
+# Description: Gambling websites licensed or operating in Sweden.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 45
+
+0.0.0.0 10bet.se
+0.0.0.0 888.se
+0.0.0.0 888casino.se
+0.0.0.0 atg.se
+0.0.0.0 bet365.com
+0.0.0.0 bethard.com
+0.0.0.0 betinia.se
+0.0.0.0 betmgm.se
+0.0.0.0 betsson.com
+0.0.0.0 casinoepic.se
+0.0.0.0 casinostugan.com
+0.0.0.0 cherry.com
+0.0.0.0 comeon.com
+0.0.0.0 coolbet.com
+0.0.0.0 dbet.com
+0.0.0.0 expekt.se
+0.0.0.0 flaxcasino.se
+0.0.0.0 gogocasino.com
+0.0.0.0 goldenbull.se
+0.0.0.0 hajper.com
+0.0.0.0 happycasino.se
+0.0.0.0 jubla.se
+0.0.0.0 klirr.com
+0.0.0.0 leovegas.com
+0.0.0.0 lodur.se
+0.0.0.0 luckycasino.com
+0.0.0.0 mariacasino.se
+0.0.0.0 mrgreen.se
+0.0.0.0 mrvegas.se
+0.0.0.0 ninjacasino.se
+0.0.0.0 onecasino.se
+0.0.0.0 paf.se
+0.0.0.0 pokerstars.se
+0.0.0.0 prontocasino.se
+0.0.0.0 quickcasino.se
+0.0.0.0 reviant.se
+0.0.0.0 slotv.se
+0.0.0.0 snabbare.com
+0.0.0.0 snurrcasino.se
+0.0.0.0 spelklubben.se
+0.0.0.0 storspelare.se
+0.0.0.0 svenskaspel.se
+0.0.0.0 swiper.se
+0.0.0.0 unibet.se
+0.0.0.0 veraandjohn.se

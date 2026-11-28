@@ -1,0 +1,9 @@
+# Title: AdGuard European vice blocklist - Gambling (Belgium)
+# Description: Gambling websites licensed or operating in Belgium.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 2
+
+777.be
+circus.be

@@ -1,0 +1,31 @@
+# Title: AdGuard European vice blocklist - Gambling (Poland)
+# Description: Gambling websites licensed or operating in Poland.
+# Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+# License: MIT
+# Expires: 7 days
+# Entries: 24
+
+bestbet24.pl
+bet4fun.pl
+betclic.pl
+betcris.pl
+betfan.pl
+betters.pl
+ebetx.pl
+efortuna.pl
+etoto.pl
+ewinner.pl
+fuksiarz.pl
+iforbet.pl
+lotto.pl
+lvbet.pl
+milenium.pl
+noblebet.pl
+okbet.pl
+pzbuk.pl
+sts.pl
+superbet.pl
+totalbet.pl
+totalcasino.pl
+totolotek.pl
+trafonline.pl

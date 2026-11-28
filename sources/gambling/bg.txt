@@ -1,5 +1,5 @@
 # Gambling websites operating in Bulgaria
-# One domain per line. Text after # is a comment (brand / operator / note).
+# Source: NRA register as cited by onlinezalagane.bg, casino-info.bg, footballwhispers.com (Nov 2026). Comments name the operator.
 
 winbet.bg                # Winbet / УИН БЕТ ОНЛАЙН ЕООД [NRA-licensed]
 efbet.com                # Efbet / Brobet Limited [NRA-licensed]

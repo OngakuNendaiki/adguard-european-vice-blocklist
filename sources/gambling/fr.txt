@@ -1,0 +1,25 @@
+# Gambling websites licensed or operating in France
+# Source: anj.fr/offre-de-jeu-et-marche/operateurs-agrees (official ANJ list)
+
+circusbet.fr
+daznbet.fr
+bwin.fr
+partypoker.fr
+betclic.fr
+betsson.fr
+unibet.fr
+zeturf.fr
+feelingbet.fr
+olybet.fr
+genybet.fr
+bet365.fr
+yesorno-jeu.fr
+netbet.fr
+netbetsport.fr
+pmu.fr
+pokerstars.fr
+pokerstarsmobile.fr
+betstars.fr
+pokerstarssports.fr
+vbet.fr
+winamax.fr

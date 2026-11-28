@@ -1,0 +1,13 @@
+! Title: AdGuard European vice blocklist - Gambling (Portugal)
+! Description: Gambling websites licensed or operating in Portugal.
+! Homepage: https://github.com/OngakuNendaiki/adguard-european-vice-blocklist
+! License: MIT
+! Expires: 7 days
+! Entries: 6
+!
+||betano.pt^
+||casinoportugal.pt^
+||goldenpark.pt^
+||placard.pt^
+||solverde.pt^
+||vincino.pt^
